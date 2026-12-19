@@ -1,7 +1,7 @@
 {
   "name": "fastgpu",
   "displayName": "FastGPU",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Live cloud GPU rental prices across providers, the cheapest GPU setups that can run an AI job, and a procurement skill that keeps an agent inside a budget before anything is rented.",
   "author": {
     "name": "FastGPU",
