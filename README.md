@@ -37,3 +37,9 @@ Prices are in US dollars, change often, and are quotes for the moment they were 
 ## Support
 
 https://fastgpu.co/support or hello@fastgpu.co
+
+
+## Live Model-to-GPU Matrix & Markdown Feeds (v1.9.0)
+
+- **`get_model_gpu_matrix`**: Compare live `$/hr`, `$/1M tokens`, LoRA/QLoRA fine-tuning, and ComfyUI video/image costs across 15 current open-weight models on B200, H200, H100 SXM, RTX 5090, and RTX 4090 (`GET https://fastgpu.co/api/v1/matrix`).
+- **Citation-ready Markdown feeds**: [`/gpu-prices.md`](https://fastgpu.co/gpu-prices.md) and [`/model-gpu-matrix.md`](https://fastgpu.co/model-gpu-matrix.md), plus MCP resources `fastgpu://matrix/model-to-gpu` and `fastgpu://feeds/gpu-prices-markdown`.
