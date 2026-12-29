@@ -1,8 +1,8 @@
 {
   "name": "fastgpu",
   "displayName": "FastGPU",
-  "version": "1.2.0",
-  "description": "Live cloud GPU rental prices across providers, the cheapest GPU setups that can run an AI job, and a procurement skill that keeps an agent inside a budget before anything is rented.",
+  "version": "1.3.0",
+  "description": "Compare live GPU rentals, size an open model, price a cluster or plan a Q1 2027 budget for fine-tuning, serving and batch inference. Read-only, no API key.",
   "author": {
     "name": "FastGPU",
     "email": "hello@fastgpu.co",
