@@ -57,3 +57,9 @@ https://fastgpu.co/support or hello@fastgpu.co
 
 - **`get_model_gpu_matrix`**: Compare live `$/hr`, `$/1M tokens`, LoRA/QLoRA fine-tuning, and ComfyUI video/image costs across 15 current open-weight models on B200, H200, H100 SXM, RTX 5090, and RTX 4090 (`GET https://fastgpu.co/api/v1/matrix`).
 - **Citation-ready Markdown feeds**: [`/gpu-prices.md`](https://fastgpu.co/gpu-prices.md) and [`/model-gpu-matrix.md`](https://fastgpu.co/model-gpu-matrix.md), plus MCP resources `fastgpu://matrix/model-to-gpu` and `fastgpu://feeds/gpu-prices-markdown`.
+
+## Q1 2027 GPU Rental vs. LLM API Break-Even & Bare-Metal Servers
+
+- **[24/7 GPU Inference vs. LLM API Calculator](https://fastgpu.co/gpu-inference-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-claude-plugin)**: compare monthly self-hosted GPU bills against per-token LLM API spend for Qwen4-35B-A3B, DeepSeek-V4.1-Flash, GLM-5.4, and Llama 3.3 70B.
+- **[Dedicated Bare-Metal GPU Servers](https://fastgpu.co/bare-metal-gpu?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-claude-plugin)** and **[8-GPU Server Rental](https://fastgpu.co/8-gpu-server-rental?utm_source=github&utm_medium=readme&utm_campaign=fastgpu-claude-plugin)**: live monthly bare-metal H100, H200, B200, L40S, and RTX 5090 rates alongside [Vultr $300 starter credit](https://fastgpu.co/free-gpu-credits/vultr) and [Database Mart 10% off (FASTGPU10)](https://fastgpu.co/free-gpu-credits/databasemart).
+- **[Interactive Hugging Face Space](https://huggingface.co/spaces/fastgpu/llm-inference-cost-calculator)**: browser-based Q1 2027 break-even estimator.
