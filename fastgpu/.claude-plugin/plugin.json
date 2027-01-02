@@ -1,0 +1,28 @@
+{
+  "name": "fastgpu",
+  "displayName": "FastGPU",
+  "version": "1.4.0",
+  "description": "Live Q1 2027 cloud GPU $/GB-VRAM/hr benchmark, model VRAM sizing, vLLM tok/s, and flat-monthly vs on-demand quotes. Read-only, no API key.",
+  "author": {
+    "name": "FastGPU",
+    "email": "hello@fastgpu.co",
+    "url": "https://fastgpu.co"
+  },
+  "homepage": "https://fastgpu.co/docs",
+  "license": "MIT",
+  "keywords": [
+    "gpu",
+    "cloud gpu",
+    "gpu prices",
+    "gpu rental",
+    "procurement",
+    "budget",
+    "fine-tuning",
+    "inference"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://fastgpu.co/docs",
+  "supportUrl": "https://fastgpu.co/support",
+  "privacyPolicyUrl": "https://fastgpu.co/legal/privacy",
+  "termsOfServiceUrl": "https://fastgpu.co/legal/terms"
+}
